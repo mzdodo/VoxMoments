@@ -1,0 +1,23 @@
+# 构建目录（CMake/MSBuild 产物）
+/build/
+/build_cpu/
+
+# 便携交付包（数 GB：EXE + 内置 Python + CrispASR 模型，整目录拷贝分发，不入库）
+/Portable_GPU/
+/Portable_CPU/
+
+# 自检运行产物（跑时再生）
+/scripts/test/timeline_check.json
+/scripts/test/rack_layout_*.json
+/scripts/test/.vm_asr_tmp/
+
+# Python 缓存
+__pycache__/
+
+# 内部工作文档与本地状态（开源仓库不含；本地排除项另见 .git/info/exclude）
+/reference/
+/HANDOFF.md
+/bug_audit_report.md
+
+# 内部图标选型过程图（不入库）
+/resources/icon_options/
